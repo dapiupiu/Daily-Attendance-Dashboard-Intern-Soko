@@ -9,4 +9,4 @@
 | E2 | `=ARRAYFORMULA(IF(Raw!A2:A="","",IF(D2:D>=Setting!$B$2,1,0)))` |
 | F2 | `=ARRAYFORMULA(IF(Raw!A2:A="","",Raw!H2:H))` |
 | G2 | `=ARRAYFORMULA(IF(Raw!A2:A="","",Raw!G2:G))` |
-| H2 | `=ARRAYFORMULA(IF(A2:A="","",B2:B&"|"&TEXT(C2:C,"yyyymmdd")))` |
+| H2 | `=ARRAYFORMULA(IF(A2:A="","",B2:B&"`|`"&TEXT(C2:C,"yyyymmdd")))` |
