@@ -1,0 +1,10 @@
+# Abaikan file sistem
+.DS_Store
+Thumbs.db
+
+# Abaikan file mentah
+data/raw/
+*.xlsx
+
+# Abaikan konfigurasi lokal
+.env
