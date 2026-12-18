@@ -5,6 +5,7 @@ Thumbs.db
 # Abaikan file mentah
 data/raw/
 *.xlsx
+*.csv
 
 # Abaikan konfigurasi lokal
 .env
