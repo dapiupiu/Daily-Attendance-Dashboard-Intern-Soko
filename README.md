@@ -31,7 +31,7 @@ Membangun *pipeline* data: **Google Form → Google Sheets (Engine) → Looker S
 - 3 intern belum pernah submit: Nasywa Siti Nabilah, Adelia Nurrahmi, Gregorius Yordan Haryanto.
 
 ## Dokumentasi & Panduan
-- `docs/panduan_hrd.md`: Panduan lengkap untuk tim HROD.
+- `docs/hrd_guide_ppt.pdf`: Panduan lengkap untuk tim HROD.
 - `docs/aturan_hitung.md`: Detail aturan bisnis.
 - `formulas/`: Kumpulan rumus per tab.
 - `CHANGELOG.md`: Riwayat pengembangan dan *lessons learned*.
