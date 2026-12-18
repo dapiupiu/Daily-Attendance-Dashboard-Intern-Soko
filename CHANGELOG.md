@@ -8,9 +8,9 @@
 - `Data_Clean`: normalisasi nama, pemisahan tanggal/jam, penanda terlambat (logika jam ganti hari).
 - `Kunci` & `Fact_Harian`: 532+ baris (kombinasi intern × hari kerja).
 - Validasi s.d. 11 Des 2026: 393 hadir (73,9%), 363 tepat waktu / 30 terlambat, mood rata-rata 3,93.
-- Looker Studio: 4 halaman (Ringkasan, Per Intern, Pola & Mood, Rekap Bulanan), filter report-level, 11 calculated field.
+- Looker Studio: 2 halaman (Summary and Detail Attendance), filter report-level, 11 calculated field.
 - `Data_Dictionary`: penjelasan seluruh tab dan kolom untuk HRD.
-- `PANDUAN_HRD.md`: panduan lengkap penggunaan spreadsheet.
+- `hrd_guide_ppt.pdf`: panduan lengkap penggunaan spreadsheet.
 - Integrasi Gemini API via Apps Script (`generateAttendanceSummary`) untuk rangkuman otomatis (diuji, ditunda tampilannya di Looker).
 - Trigger otomatis (Time-driven) untuk menjalankan rangkuman setiap malam.
 
