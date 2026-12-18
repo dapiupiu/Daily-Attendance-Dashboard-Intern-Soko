@@ -98,14 +98,6 @@ flowchart TD
 | Terlambat | 30 |
 | Rata-rata mood | 3,93 |
 
-### Intern yang Belum Pernah Submit
-
-Terdapat 3 intern yang belum pernah melakukan submit:
-
-1. Nasywa Siti Nabilah
-2. Adelia Nurrahmi
-3. Gregorius Yordan Haryanto
-
 ## Cara Menjalankan / Replikasi
 
 ### 1. Persiapan Google Sheets
