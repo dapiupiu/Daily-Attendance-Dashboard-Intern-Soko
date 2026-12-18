@@ -37,7 +37,7 @@ Membangun *pipeline* data:
 | Komponen | Fungsi |
 |:---|:---|
 | **Google Sheets** | Berfungsi sebagai *engine*: membersihkan data, menerapkan aturan hitung, membuat tabel fakta. |
-| **Looker Studio** | Digunakan untuk visualisasi interaktif (4 halaman: Ringkasan, Per Intern, Pola & Mood, Rekap Bulanan). |
+| **Looker Studio** | Digunakan untuk visualisasi interaktif (2 halaman: Ringkasan dan Detail Attendance). |
 | **Gemini API (opsional)** | Via Apps Script untuk menghasilkan rangkuman eksekutif otomatis. |
 
 ## Arsitektur Data
